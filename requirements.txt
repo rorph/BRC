@@ -1,0 +1,4 @@
+# brc_parse has no external dependencies.
+# All imports (struct, datetime, csv, json, argparse, pathlib) are Python stdlib.
+#
+# Minimum Python version: 3.8
